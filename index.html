@@ -1,0 +1,30 @@
+<<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em busca da cidade perdida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="cenario-inicio.png" alt="Floresta">
+            <p>Um dia desses, dentro de um livro da biblioteca da escola, eu descobri uma carta antiga sobre uma cidade perdida... eu decidi segui-las!</p>
+            <button class="btn-proximo" data-proximo="1">Rio de Janeiro</button>
+            <button class="btn-proximo" data-proximo="2">Pernambuco</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <p>No Rio de Janeiro, você encontra uma pista no topo do Pão de Açúcar!</p>
+            <button class="btn-proximo" data-proximo="3">Seguir para a próxima pista</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <p>Em Pernambuco, você descobre um mapa escondido no Olinda!</p>
+            <button class="btn-proximo" data-proximo="4">Seguir o mapa</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
